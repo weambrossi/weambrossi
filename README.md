@@ -12,10 +12,10 @@ weambrossi@github:~$ whoami
 ```console
 weambrossi@github:~$ ./streak.sh
 
-  total contributions  1,242       Sep 2, 2024 - present
-  current streak       1 day       Dec 2, 2026
+  total contributions  1,268       Sep 2, 2024 - present
+  current streak       2 days      Dec 2, 2026 - Dec 3, 2026
   longest streak       9 days      Feb 5, 2026 - Feb 13, 2026
 
-  last updated 2026-12-03 UTC
+  last updated 2026-12-04 UTC
 ```
 <!-- streak:end -->
